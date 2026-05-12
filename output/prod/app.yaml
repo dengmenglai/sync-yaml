@@ -1,0 +1,13 @@
+app:
+  name: my-application
+  version: 1.0.0
+database:
+  host: prod-db.example.com
+  port: '3306'
+  name: app_prod
+  user: prod_user
+  password: ${DB_PASSWORD}
+redis:
+  host: prod-redis.example.com
+  port: '6379'
+environment: prod

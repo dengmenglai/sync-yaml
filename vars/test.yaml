@@ -1,0 +1,8 @@
+# 测试环境配置
+db:
+  host: test-db.internal
+  name: app_test
+  user: test_user
+
+redis:
+  host: test-redis.internal

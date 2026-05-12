@@ -1,0 +1,13 @@
+app:
+  name: my-application
+  version: 1.0.0
+database:
+  host: localhost
+  port: '3306'
+  name: app_dev
+  user: root
+  password: ${DB_PASSWORD}
+redis:
+  host: localhost
+  port: '6379'
+environment: dev

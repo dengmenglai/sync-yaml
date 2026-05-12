@@ -1,0 +1,11 @@
+# 基础配置（所有环境共享）
+app:
+  name: my-application
+  version: "1.0.0"
+
+db:
+  port: 3306
+  user: app_user
+
+redis:
+  port: 6379

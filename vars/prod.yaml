@@ -1,0 +1,8 @@
+# 生产环境配置
+db:
+  host: prod-db.example.com
+  name: app_prod
+  user: prod_user
+
+redis:
+  host: prod-redis.example.com

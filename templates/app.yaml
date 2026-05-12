@@ -1,0 +1,17 @@
+# 应用配置模板
+app:
+  name: "{{ app.name }}"
+  version: "{{ app.version }}"
+  
+database:
+  host: "{{ db.host }}"
+  port: "{{ db.port }}"
+  name: "{{ db.name }}"
+  user: "{{ db.user }}"
+  password: "${DB_PASSWORD}"
+  
+redis:
+  host: "{{ redis.host }}"
+  port: "{{ redis.port }}"
+  
+environment: "{{ env.name }}"
